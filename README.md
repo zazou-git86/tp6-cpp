@@ -1,0 +1,32 @@
+# TP 6 de C++ 
+## Chared Zahim et Outlioua Noura 
+### 2A Info TP2 
+
+# 1. Itérateurs en C++ 
+
+## Question 1.
+
+On remarque que le set n'affiche que les 20 nombres de 0 à 20 qu'une seule fois. 
+Il n'affiche donc pas les doublons, d'où une taille de set de 21 et non 1000. 
+
+## Question 2. 
+
+Une relation d'ordre est utilisé car elle permet d'avoir dans le conteneurs des éléments égaux ou des paires (clé, valeur pour la map) identiques. 
+
+## Test d'erreur sur le stack 
+
+src/iteration.cpp: In function ‘int main()’:
+src/iteration.cpp:72:19: error: ‘class std::stack<int>’ has no member named ‘begin’
+   72 |     display(stack.begin(), stack.end());
+      |                   ^~~~~
+src/iteration.cpp:72:34: error: ‘class std::stack<int>’ has no member named ‘end’
+   72 |     display(stack.begin(), stack.end());
+      |                                  ^~~
+make: *** [Makefile:12: iteration.o] Error 1
+
+Le stack n'est donc pas une collection. 
+
+# 2. Taille et capacité d'un vecteur 
+
+## Question 3. 
+
