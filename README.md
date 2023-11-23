@@ -11,7 +11,7 @@ Il n'affiche donc pas les doublons, d'où une taille de set de 21 et non 1000.
 
 ## Question 2. 
 
-Une relation d'ordre est utilisé car elle permet d'avoir dans le conteneurs des éléments égaux ou des paires (clé, valeur pour la map) identiques. 
+Une relation d'ordre est utilisé car elle permet d'avoir dans le conteneurs des éléments égaux (pour les set) ou des paires (clé, valeur pour la map) identiques. 
 
 ## Test d'erreur sur le stack 
 
@@ -30,3 +30,6 @@ Le stack n'est donc pas une collection.
 
 ## Question 3. 
 
+Le vector est implémenté avec une allocation dynamique du tableau. c'est-à-dire que la capacité d'un vector augmente dynamiquement au fur et à mesure que des éléments sont insérés. Le vector s'agrandit donc pour acceuillir les éléments. 
+
+# 3. Tri à l'aide d'une priority queue
