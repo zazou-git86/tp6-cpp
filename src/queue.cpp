@@ -9,11 +9,12 @@
 #include <queue>
 using namespace std; 
 
-vector<int> SortByPriorityQueue (const vector<int> & v){
-    vector<int> vSorted;
-    priority_queue<int, vector<int>, greater<int>> q;
+template<typename T>
+vector<T> SortByPriorityQueue (const vector<T> & v){
+    vector<T> vSorted;
+    priority_queue<T, vector<T>, greater<T>> q;
     
-    for (vector<int>::const_iterator it = v.begin(); it!= v.end(); ++it){
+    for (typename vector<T>::const_iterator it = v.begin(); it!= v.end(); ++it){
         q.push(*it); 
          
     }
