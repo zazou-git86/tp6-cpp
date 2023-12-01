@@ -3,7 +3,10 @@ CXXFLAGS = -pedantic -std=c++11 -Wall -Wextra -I./include
 
 .PHONY: all clean
 
-all: iteration vector queue map
+all: iteration vector queue map algo
+
+algo: algo.o
+	$(CXX) $^ -o $@
 
 map : map.o
 	$(CXX) $^ -o $@
@@ -23,6 +26,9 @@ map.o: src/map.cpp
 queue.o : src/queue.cpp
 	$(CXX) $(CXXFLAGS) -c $< -o $@ 
 
+algo.o : src/algo.cpp
+	$(CXX) $(CXXFLAGS) -c $< -o $@ 
+
 iteration.o: src/iteration.cpp 
 	$(CXX) $(CXXFLAGS) -c $< -o $@
 
@@ -34,3 +40,4 @@ clean:
 	rm -f vector 
 	rm -f queue
 	rm -f map
+	rm -f algo

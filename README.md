@@ -49,3 +49,4 @@ Cependant, après la norme c++17, il est désormais possible d'utiliser pair san
 
 Le test est toujours vrai, car étant donné que tab[12] n'est pas défini au préalable, l'appel de tab[12] retournera 0. 
 De plus, si cette valeur n'existe pas en mémoire, le compilateur se charge de le créer. C'est pour cela que la valeur tab.size()est de 3. 
+
