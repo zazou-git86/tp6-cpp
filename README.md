@@ -33,3 +33,19 @@ Le stack n'est donc pas une collection.
 Le vector est implémenté avec une allocation dynamique du tableau. c'est-à-dire que la capacité d'un vector augmente dynamiquement au fur et à mesure que des éléments sont insérés. Le vector s'agrandit donc pour acceuillir les éléments. 
 
 # 3. Tri à l'aide d'une priority queue
+
+# 4. Tableaux associatifs 
+
+## Question 4
+
+On en déduit que less<string> utilise l'ordre alphabétique. 
+
+## Question 5 
+
+Le modèle de fonction make_pair ne nécessite pas de préciser son type alors que pour pair, il est indispensable de le préciser sinon cà ne compile pas car on appelle un constructeur d'un objet qui n'existe pas. 
+Cependant, après la norme c++17, il est désormais possible d'utiliser pair sans préciser son type. Ce qui rend le modèle de fonction make_paire dispensable. 
+
+## Question 6
+
+Le test est toujours vrai, car étant donné que tab[12] n'est pas défini au préalable, l'appel de tab[12] retournera 0. 
+De plus, si cette valeur n'existe pas en mémoire, le compilateur se charge de le créer. C'est pour cela que la valeur tab.size()est de 3. 
