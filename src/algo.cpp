@@ -8,6 +8,7 @@
 #include <ctime>
 #include <queue>
 #include <map>
+#include <iterator> 
 using namespace std;
 
 template <typename Iterator>
@@ -38,6 +39,14 @@ void SortVariant(Iterator start, Iterator end){
     }
 }
 
+template <typename Iterator>
+void SwapElement(Iterator it1, Iterator it2){
+    typedef typename std::iterator_traits<Iterator>::value_type value_type;
+    value_type tmp = *it1;
+    *it1 = *it2;
+    *it2 = tmp;
+}
+
 
 int main(){
     cout << "test subSeq" << endl; 
@@ -62,6 +71,21 @@ int main(){
         cout << *it << " "; 
     }
 
-    cout << endl; 
+    cout << endl;
+
+    cout << "test swap" << endl; 
+    cout << "before swapping" << endl; 
+    for(vector<int>::iterator it = x.begin(); it!= x.end(); it++){
+        cout << *it << " "; 
+    }
+    cout <<endl; 
+
+    SwapElement(x.begin(), x.begin()+3);
+    cout << "after swapping" << endl; 
+    for(vector<int>::iterator it = x.begin(); it!= x.end(); it++){
+        cout << *it << " "; 
+    }
+    cout <<endl; 
+
     return 0; 
 }

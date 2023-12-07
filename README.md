@@ -50,3 +50,8 @@ Cependant, après la norme c++17, il est désormais possible d'utiliser pair san
 Le test est toujours vrai, car étant donné que tab[12] n'est pas défini au préalable, l'appel de tab[12] retournera 0. 
 De plus, si cette valeur n'existe pas en mémoire, le compilateur se charge de le créer. C'est pour cela que la valeur tab.size()est de 3. 
 
+# 5. Algorithmes 
+
+## c. Alternatives C++11 pour l'échange d'élément dans un conteneur
+
+L'alternative à partir de C++11 serait d'utiliser la fonction std::swap du header <algorithm> pour échanger les valeurs. std::swap est capable d'échanger les éléments de n'importe quel type, et cela inclut les types définis par l'utilisateur, tant que l'opération de copie/mouvement et de destruction est correctement définie.
